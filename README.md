@@ -1,41 +1,41 @@
 <div align="center">
 
-<!-- 🔥 ALERT THEMED HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A0F0A,25:FF4500,50:FF6B00,75:FF8C00,100:1A0F0A&height=230&section=header&text=SMART%20GREEN%20ZONE%20GUARDIAN&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=IoT%20%7C%20Fire%20Detection%20%7C%20Illegal%20Logging%20Monitoring&descAlignY=60&descSize=16&animation=fadeIn" alt="Smart Green Zone Guardian Header Banner" />
+<!-- 🌿 GREEN ZONE THEMED HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071E12,25:15803D,50:22C55E,75:16A34A,100:071E12&height=230&section=header&text=SMART%20GREEN%20ZONE%20GUARDIAN&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=IoT%20%7C%20Fire%20Detection%20%7C%20Illegal%20Logging%20Monitoring&descAlignY=60&descSize=16&animation=fadeIn" alt="Smart Green Zone Guardian Header Banner" />
 
 <br/>
 
 <!-- 🛡️ PROJECT LOGO -->
 <img src="./public/logo%20(2).png" alt="Smart Green Zone Guardian Official Logo" width="220" />
 
-<p><sub><b>Figure 1:</b> Official Emblem & Logo — Smart Green Zone Guardian</sub></p>
+<p><sub><b>Figure 1:</b> Official Emblem &amp; Logo — Smart Green Zone Guardian</sub></p>
 
-<!-- 🔥 TYPING ANIMATION -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1000&color=FF6B00&center=true&vCenter=true&width=900&lines=🔥+Early+Fire+Risk+Detection;🪓+Illegal+Logging+Monitoring;📡+ESP32+%7C+Multi-Sensor+Array+%7C+ThingSpeak+Cloud;🚨+24x7+Real-Time+Twilio+SMS+Alerts;🌱+IoT+Powered+Environmental+Protection)](https://git.io/typing-svg)
-
-<br/>
-
-<!-- 🔥 COLORFUL BADGES -->
-![ESP32](https://img.shields.io/badge/ESP32-DevKit%20V1-FF4500?style=for-the-badge&logo=espressif&logoColor=white)
-![IoT](https://img.shields.io/badge/IoT-Live%20Monitoring-FF6B00?style=for-the-badge)
-![Cloud](https://img.shields.io/badge/Cloud-ThingSpeak-FF8C00?style=for-the-badge)
-![Embedded C](https://img.shields.io/badge/Embedded-C/C++-D35400?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Alerts](https://img.shields.io/badge/Twilio-Instant%20SMS-FF4500?style=for-the-badge&logo=twilio&logoColor=white)
+<!-- 🌿 TYPING ANIMATION -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1000&color=22C55E&center=true&vCenter=true&width=900&lines=🌲+Early+Fire+Risk+Detection;🪓+Illegal+Logging+Monitoring;📡+ESP32+%7C+Multi-Sensor+Array+%7C+ThingSpeak+Cloud;🚨+24x7+Real-Time+Twilio+SMS+Alerts;🌱+IoT+Powered+Environmental+Protection)](https://git.io/typing-svg)
 
 <br/>
 
-![Status](https://img.shields.io/badge/System-Active-FF6B00?style=flat-square)
-![Mode](https://img.shields.io/badge/Monitoring-24x7-FF4500?style=flat-square)
-![Protection](https://img.shields.io/badge/Zone-Green%20Protection-FF8C00?style=flat-square)
-![Firmware](https://img.shields.io/badge/IDE-Arduino%20IDE-D35400?style=flat-square)
+<!-- 🌿 GREEN THEMED BADGES -->
+![ESP32](https://img.shields.io/badge/ESP32-DevKit%20V1-15803D?style=for-the-badge&logo=espressif&logoColor=white)
+![IoT](https://img.shields.io/badge/IoT-Live%20Monitoring-16A34A?style=for-the-badge)
+![Cloud](https://img.shields.io/badge/Cloud-ThingSpeak-059669?style=for-the-badge)
+![Embedded C](https://img.shields.io/badge/Embedded-C/C++-047857?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Alerts](https://img.shields.io/badge/Twilio-Instant%20SMS-166534?style=for-the-badge&logo=twilio&logoColor=white)
+
+<br/>
+
+![Status](https://img.shields.io/badge/System-Active-16A34A?style=flat-square)
+![Mode](https://img.shields.io/badge/Monitoring-24x7-15803D?style=flat-square)
+![Protection](https://img.shields.io/badge/Zone-Green%20Protection-059669?style=flat-square)
+![Firmware](https://img.shields.io/badge/IDE-Arduino%20IDE-047857?style=flat-square)
 
 </div>
 
 ---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="Section Divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071E12,50:22C55E,100:071E12&height=3" width="100%" alt="Green Section Divider" />
 
-## 🔥 Project Overview
+## 🌱 Project Overview
 
 > **Smart Green Zone Guardian** is an **IoT-based environmental monitoring and protection system** designed to detect **early fire risks** and **illegal logging activities** in forests, plantations, and protected green zones.
 
@@ -43,12 +43,12 @@ Built around the **ESP32 DevKit V1**, the system continuously monitors six criti
 
 <div align="center">
 
-![Temperature](https://img.shields.io/badge/🌡️-Temperature-FF4500?style=for-the-badge)
-![Humidity](https://img.shields.io/badge/💧-Humidity-FF6B00?style=for-the-badge)
-![Smoke](https://img.shields.io/badge/🌫️-Smoke%20%2F%20Dust-FF8C00?style=for-the-badge)
-![Gas](https://img.shields.io/badge/🧪-Gas%20(CO2)-D35400?style=for-the-badge)
-![Sound](https://img.shields.io/badge/🔊-Sound-FF4500?style=for-the-badge)
-![Vibration](https://img.shields.io/badge/📳-Vibration-FF6B00?style=for-the-badge)
+![Temperature](https://img.shields.io/badge/🌡️-Temperature-15803D?style=for-the-badge)
+![Humidity](https://img.shields.io/badge/💧-Humidity-16A34A?style=for-the-badge)
+![Smoke](https://img.shields.io/badge/🌫️-Smoke%20%2F%20Dust-059669?style=for-the-badge)
+![Gas](https://img.shields.io/badge/🧪-Gas%20(CO2)-047857?style=for-the-badge)
+![Sound](https://img.shields.io/badge/🔊-Sound-166534?style=for-the-badge)
+![Vibration](https://img.shields.io/badge/📳-Vibration-10B981?style=for-the-badge)
 
 </div>
 
@@ -56,7 +56,7 @@ It combines **local OLED readouts**, an **on-site emergency siren**, **real-time
 
 ---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="Section Divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071E12,50:22C55E,100:071E12&height=3" width="100%" alt="Green Section Divider" />
 
 ## 📸 Hardware Prototype & Live Showcase
 
@@ -64,59 +64,60 @@ It combines **local OLED readouts**, an **on-site emergency siren**, **real-time
 
 <img src="./public/img1.jpeg" alt="Smart Green Zone Guardian Working Hardware Prototype and Exhibition Setup" width="85%" />
 
-<p><sub><b>Figure 2:</b> Working Hardware Prototype &amp; Exhibition Showcase — Miniature forest diorama featuring the acrylic-enclosed ESP32 sensor unit mounted on a central tree, flanked by live presentation slides (left), real-time ThingSpeak analytics dashboard (right), and the system architecture &amp; flowchart poster (front).</sub></p>
+<p><sub><b>Figure 2 (<code>public/img1.jpeg</code>):</b> Working Hardware Prototype &amp; Exhibition Showcase — Miniature forest diorama featuring the acrylic-enclosed ESP32 sensor unit mounted on a central tree, flanked by live presentation slides (left), real-time ThingSpeak analytics dashboard (right), and the system architecture &amp; flowchart poster (front).</sub></p>
 
 </div>
 
 ---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="Section Divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071E12,50:22C55E,100:071E12&height=3" width="100%" alt="Green Section Divider" />
 
 ## 🎬 Live System Demonstrations
 
-### 1. OLED Boot Status & Real-Time Twilio SMS Alerts
-
-> Demonstrates the **0.96" I2C OLED display** initializing (`Forest Monitor — System Starting...`) inside the hardware enclosure, followed by **live Twilio SMS alerts** delivered to a mobile device for both **Forest Fire** and **Illegal Logging** detection events.
+Click either animated preview below (or the buttons underneath) to open the **full HD MP4 video with audio**.
 
 <div align="center">
 
-<video src="./public/video1.mp4" controls width="420">
-  Your Markdown viewer does not support inline video playback.
-  <a href="./public/video1.mp4">Click here to watch Demo Video 1</a>.
-</video>
-
-<p><sub><b>Video 1 (<code>public/video1.mp4</code>):</b> Hardware OLED Startup &amp; Real-Time Twilio SMS Notifications on Smartphone</sub></p>
-
-[![Watch Demo 1](https://img.shields.io/badge/▶%20Watch%20Demo%201-OLED%20%26%20Twilio%20SMS%20Alerts-FF4500?style=for-the-badge)](./public/video1.mp4)
+<table>
+  <tr>
+    <th align="center" width="50%">📱 Demo 1 — OLED Boot &amp; Real-Time Twilio SMS Alerts</th>
+    <th align="center" width="50%">🔥 Demo 2 — Flame/Smoke Test &amp; ThingSpeak Cloud Dashboard</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <a href="./public/video1.mp4">
+        <img src="./public/video1.gif" alt="Demo 1: OLED System Boot and Real-Time Twilio SMS Alerts" width="280" />
+      </a>
+      <br/><br/>
+      <sub><b>Video 1 (<code>public/video1.mp4</code>):</b> Shows the 0.96" I2C OLED display initializing (<i>Forest Monitor — System Starting...</i>), followed by instant Twilio SMS notifications arriving on mobile for both <b>Forest Fire</b> and <b>Illegal Logging</b> triggers.</sub>
+      <br/><br/>
+      <a href="./public/video1.mp4">
+        <img src="https://img.shields.io/badge/▶%20Full%20HD%20Video%201-OLED%20%26%20SMS%20Alerts%20(MP4)-15803D?style=for-the-badge" alt="Watch Full HD Video 1" />
+      </a>
+    </td>
+    <td align="center" valign="top">
+      <a href="./public/video2.mp4">
+        <img src="./public/video2.gif" alt="Demo 2: Live Flame and Smoke Sensor Test with ThingSpeak Live Charts" width="280" />
+      </a>
+      <br/><br/>
+      <sub><b>Video 2 (<code>public/video2.mp4</code>):</b> Demonstrates live flame &amp; smoke testing beside the enclosed sensor node, triggering real-time telemetry updates across the <b>ThingSpeak Cloud Dashboard</b> (Temperature, Gas, Sound, Smoke/Dust &amp; Vibration charts).</sub>
+      <br/><br/>
+      <a href="./public/video2.mp4">
+        <img src="https://img.shields.io/badge/▶%20Full%20HD%20Video%202-Flame%20Test%20%26%20ThingSpeak%20(MP4)-16A34A?style=for-the-badge" alt="Watch Full HD Video 2" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 </div>
 
 ---
 
-### 2. Live Flame / Smoke Sensor Test & ThingSpeak Cloud Dashboard
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071E12,50:22C55E,100:071E12&height=3" width="100%" alt="Green Section Divider" />
 
-> Demonstrates live **fire and smoke testing** next to the enclosed multi-sensor node, triggering immediate real-time telemetry updates across the **ThingSpeak Cloud Dashboard** charts (`Temperature`, `Gas Concentration`, `Sound Activity`, `Particulate Matter / Smoke`, and `Vibration Activity`).
+## 🌍 Problem Statement & Proposed Solution
 
-<div align="center">
-
-<video src="./public/video2.mp4" controls width="420">
-  Your Markdown viewer does not support inline video playback.
-  <a href="./public/video2.mp4">Click here to watch Demo Video 2</a>.
-</video>
-
-<p><sub><b>Video 2 (<code>public/video2.mp4</code>):</b> Live Flame &amp; Smoke Testing with Real-Time ThingSpeak Cloud Telemetry Charts</sub></p>
-
-[![Watch Demo 2](https://img.shields.io/badge/▶%20Watch%20Demo%202-Flame%20Test%20%26%20ThingSpeak%20Dashboard-FF6B00?style=for-the-badge)](./public/video2.mp4)
-
-</div>
-
----
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="Section Divider" />
-
-## 🚨 Problem Statement & Proposed Solution
-
-### 🌍 Problem Statement
+### 🚨 Problem Statement
 
 Forests and protected green zones face severe threats due to:
 
@@ -138,7 +139,7 @@ Traditional monitoring systems are expensive, limited in coverage, or slow to re
 
 ---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="Section Divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071E12,50:22C55E,100:071E12&height=3" width="100%" alt="Green Section Divider" />
 
 ## ⚙️ System Architecture
 
@@ -156,15 +157,15 @@ Traditional monitoring systems are expensive, limited in coverage, or slow to re
 
 <div align="center">
 
-![ESP32](https://img.shields.io/badge/ESP32-Core%20Brain-FF4500?style=for-the-badge)
-![ThingSpeak](https://img.shields.io/badge/ThingSpeak-Cloud%20Dashboard-FF6B00?style=for-the-badge)
-![Twilio](https://img.shields.io/badge/Twilio-SMS%20Alerts-FF8C00?style=for-the-badge)
+![ESP32](https://img.shields.io/badge/ESP32-Core%20Brain-15803D?style=for-the-badge)
+![ThingSpeak](https://img.shields.io/badge/ThingSpeak-Cloud%20Dashboard-16A34A?style=for-the-badge)
+![Twilio](https://img.shields.io/badge/Twilio-SMS%20Alerts-059669?style=for-the-badge)
 
 </div>
 
 ---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="Section Divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071E12,50:22C55E,100:071E12&height=3" width="100%" alt="Green Section Divider" />
 
 ## 🔌 Circuit Diagram & Pin Mapping
 
@@ -191,13 +192,13 @@ Traditional monitoring systems are expensive, limited in coverage, or slow to re
 
 ---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="Section Divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071E12,50:22C55E,100:071E12&height=3" width="100%" alt="Green Section Divider" />
 
-## 🔥 Detection Logic & Thresholds
+## 🛡️ Detection Logic & Thresholds
 
 The firmware in [`code.ino`](./code.ino) evaluates live sensor readings every **2 seconds** against calibrated thresholds:
 
-| 📊 Parameter | 🔢 Threshold (`code.ino`) | 🚨 Role |
+| 📊 Parameter | 🔢 Threshold (`code.ino`) | 🎯 Role |
 |---|---|---|
 | `TEMP_THRESHOLD` | `> 32 °C` | High ambient heat indicator |
 | `GAS_THRESHOLD` | `> 3000` (ADC) | Abnormal combustion gas spike |
@@ -219,8 +220,8 @@ THEN
 
 <div align="center">
 
-![Fire Risk](https://img.shields.io/badge/ALERT-FIRE%20RISK-red?style=for-the-badge)
-![Emergency](https://img.shields.io/badge/STATUS-CRITICAL-orange?style=for-the-badge)
+![Fire Risk](https://img.shields.io/badge/ALERT-FIRE%20DETECTION-166534?style=for-the-badge)
+![Trigger](https://img.shields.io/badge/MULTI--SENSOR-CORRELATION-15803D?style=for-the-badge)
 
 </div>
 
@@ -237,8 +238,8 @@ THEN
 
 <div align="center">
 
-![Logging](https://img.shields.io/badge/DETECTION-ILLEGAL%20LOGGING-FF4500?style=for-the-badge)
-![Cooldown](https://img.shields.io/badge/SMS-ANTI--SPAM%20FLAGS-FF6B00?style=for-the-badge)
+![Logging](https://img.shields.io/badge/DETECTION-ILLEGAL%20LOGGING-047857?style=for-the-badge)
+![Cooldown](https://img.shields.io/badge/SMS-ANTI--SPAM%20FLAGS-059669?style=for-the-badge)
 
 </div>
 
@@ -246,7 +247,7 @@ THEN
 
 ---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="Section Divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071E12,50:22C55E,100:071E12&height=3" width="100%" alt="Green Section Divider" />
 
 ## ☁️ Cloud Monitoring & Telemetry
 
@@ -254,9 +255,9 @@ Live sensor metrics are uploaded over Wi-Fi to **ThingSpeak** every **20 seconds
 
 <div align="center">
 
-![ThingSpeak](https://img.shields.io/badge/ThingSpeak-Live%20Analytics-D35400?style=for-the-badge)
-![Blynk](https://img.shields.io/badge/Blynk-Compatible-FF6B00?style=for-the-badge)
-![Firebase](https://img.shields.io/badge/Firebase-Compatible-FF8C00?style=for-the-badge)
+![ThingSpeak](https://img.shields.io/badge/ThingSpeak-Live%20Analytics-15803D?style=for-the-badge)
+![Blynk](https://img.shields.io/badge/Blynk-Compatible-16A34A?style=for-the-badge)
+![Firebase](https://img.shields.io/badge/Firebase-Compatible-059669?style=for-the-badge)
 
 </div>
 
@@ -270,24 +271,24 @@ Live sensor metrics are uploaded over Wi-Fi to **ThingSpeak** every **20 seconds
 
 ---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="Section Divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071E12,50:22C55E,100:071E12&height=3" width="100%" alt="Green Section Divider" />
 
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-![ESP32](https://img.shields.io/badge/ESP32-Microcontroller-FF4500?style=for-the-badge&logo=espressif&logoColor=white)
-![Arduino IDE](https://img.shields.io/badge/Arduino-IDE-FF6B00?style=for-the-badge&logo=arduino&logoColor=white)
-![Embedded C](https://img.shields.io/badge/Embedded-C%2FC++-FF8C00?style=for-the-badge&logo=cplusplus&logoColor=white)
-![HTTP](https://img.shields.io/badge/IoT-WiFi%20%26%20HTTPS-D35400?style=for-the-badge)
-![ThingSpeak](https://img.shields.io/badge/Cloud-ThingSpeak-FF4500?style=for-the-badge)
-![Twilio](https://img.shields.io/badge/SMS-Twilio%20API-FF6B00?style=for-the-badge&logo=twilio&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-Microcontroller-15803D?style=for-the-badge&logo=espressif&logoColor=white)
+![Arduino IDE](https://img.shields.io/badge/Arduino-IDE-16A34A?style=for-the-badge&logo=arduino&logoColor=white)
+![Embedded C](https://img.shields.io/badge/Embedded-C%2FC++-059669?style=for-the-badge&logo=cplusplus&logoColor=white)
+![HTTP](https://img.shields.io/badge/IoT-WiFi%20%26%20HTTPS-047857?style=for-the-badge)
+![ThingSpeak](https://img.shields.io/badge/Cloud-ThingSpeak-166534?style=for-the-badge)
+![Twilio](https://img.shields.io/badge/SMS-Twilio%20API-10B981?style=for-the-badge&logo=twilio&logoColor=white)
 
 </div>
 
 ---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="Section Divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071E12,50:22C55E,100:071E12&height=3" width="100%" alt="Green Section Divider" />
 
 ## 📦 Setup, Libraries & Installation
 
@@ -311,11 +312,11 @@ Install the following via **Sketch → Include Library → Manage Libraries**:
 
 <div align="center">
 
-![BME280](https://img.shields.io/badge/Adafruit_BME280-Library-FF4500?style=for-the-badge)
-![BusIO](https://img.shields.io/badge/Adafruit_BusIO-Library-FF6B00?style=for-the-badge)
-![GFX](https://img.shields.io/badge/Adafruit_GFX-Library-FF8C00?style=for-the-badge)
-![SSD1306](https://img.shields.io/badge/Adafruit_SSD1306-Library-D35400?style=for-the-badge)
-![Unified](https://img.shields.io/badge/Adafruit_Unified_Sensor-Library-FF4500?style=for-the-badge)
+![BME280](https://img.shields.io/badge/Adafruit_BME280-Library-15803D?style=for-the-badge)
+![BusIO](https://img.shields.io/badge/Adafruit_BusIO-Library-16A34A?style=for-the-badge)
+![GFX](https://img.shields.io/badge/Adafruit_GFX-Library-059669?style=for-the-badge)
+![SSD1306](https://img.shields.io/badge/Adafruit_SSD1306-Library-047857?style=for-the-badge)
+![Unified](https://img.shields.io/badge/Adafruit_Unified_Sensor-Library-166534?style=for-the-badge)
 
 </div>
 
@@ -362,12 +363,12 @@ const char* twilioTo   = "ur_number";
 
 ---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="Section Divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071E12,50:22C55E,100:071E12&height=3" width="100%" alt="Green Section Divider" />
 
 ## 📁 Project Structure
 
 ```text
-Green_zone_Guardian/
+Smart-Green-Zone-Guardian/
 ├── README.md                          # Project documentation & visual showcase
 ├── code.ino                           # ESP32 firmware (sensors, OLED, ThingSpeak & Twilio SMS)
 ├── Circuit Diagram.png                # EasyEDA hardware wiring schematic
@@ -375,17 +376,19 @@ Green_zone_Guardian/
 └── public/
     ├── logo (2).png                   # Official Smart Green Zone Guardian emblem logo
     ├── img1.jpeg                      # Working prototype & exhibition showcase photo
-    ├── video1.mp4                     # Demo 1: OLED startup & live Twilio SMS alerts
-    └── video2.mp4                     # Demo 2: Flame/smoke test & ThingSpeak live dashboard
+    ├── video1.mp4                     # Demo 1 (Full HD + Audio): OLED startup & Twilio SMS alerts
+    ├── video1.gif                     # Demo 1 inline animated preview for README
+    ├── video2.mp4                     # Demo 2 (Full HD + Audio): Flame/smoke test & ThingSpeak charts
+    └── video2.gif                     # Demo 2 inline animated preview for README
 ```
 
 📄 **Full Project Report:** [Smart Green Zone Guardian.pdf](./Smart%20Green%20Zone%20Guardian.pdf)
 
 ---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="Section Divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071E12,50:22C55E,100:071E12&height=3" width="100%" alt="Green Section Divider" />
 
-## 🌱 Green IT Impact & Applications
+## 🌿 Green IT Impact & Applications
 
 | 🌍 Green IT Impact | 🚀 Real-World Applications |
 |---|---|
@@ -406,11 +409,15 @@ Green_zone_Guardian/
 
 <div align="center">
 
-> *"Protecting forests through intelligent monitoring."* 🔥🌲🤖
+[![GitHub](https://img.shields.io/badge/GitHub-cmd--Aditya-15803D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cmd-Aditya)
 
 <br/>
 
-<!-- 🔥 ALERT FOOTER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A0F0A,25:FF8C00,50:FF6B00,75:FF4500,100:1A0F0A&height=120&section=footer&animation=fadeIn" alt="Smart Green Zone Guardian Footer Banner" />
+> *"Protecting forests through intelligent monitoring."* 🌲🌱🤖
+
+<br/>
+
+<!-- 🌿 GREEN FOOTER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071E12,25:16A34A,50:22C55E,75:15803D,100:071E12&height=120&section=footer&animation=fadeIn" alt="Smart Green Zone Guardian Footer Banner" />
 
 </div>
